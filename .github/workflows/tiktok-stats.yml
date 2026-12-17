@@ -27,7 +27,7 @@ jobs:
 
       - name: Fetch TikTok profile statistics
         env:
-          TIKWM_API_KEY: ${{ secrets.SEKRIT }}
+          TIKWM_API_KEY: ${{ secrets.SUKRIT }}
         run: python .github/scripts/update_tiktok_stats.py
 
       - name: Commit updated statistics
