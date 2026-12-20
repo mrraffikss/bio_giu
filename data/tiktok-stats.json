@@ -1,16 +1,16 @@
 {
   "username": "mrraffiks",
-  "updated_at": "2026-12-20T05:02:11+00:00",
+  "updated_at": "2026-12-20T12:18:32+00:00",
   "profile": {
     "user_id": "7629450843087619090",
     "username": "mrraffiks",
     "nickname": "home/mrraffiks | Arch [🇦🇲]",
-    "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/120c0d9028653e3875f605c94259858c~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=44ca56da&x-expires=1797915600&x-signature=WvWePx1Md%2Ftw40OgnO0ZeGMUxJk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=2472a6c6&idc=useast8",
+    "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/120c0d9028653e3875f605c94259858c~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=eaa9c281&x-expires=1797940800&x-signature=HwjyEpN1pw%2FUIe4XD61FE8YtWzQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=2472a6c6&idc=useast8",
     "bio": "https://mrraffikss.github.io/bio_giu/\nдр:: 24 фев\narch Linux 🐧 <3 | (≧▽≦)\nмой 2 акаунт - @#Mrraffiks 🇦🇲 (второй ак)\nDUO: @🧸😽𝑾𝑰𝑵𝑻𝑬𝑹😽🧸",
     "verified": false,
-    "followers": 946,
-    "likes": 9691,
-    "following": 138,
+    "followers": 945,
+    "likes": 9709,
+    "following": 139,
     "videos": 34
   },
   "history": [
@@ -89,6 +89,13 @@
       "followers": 946,
       "likes": 9691,
       "following": 138,
+      "videos": 34
+    },
+    {
+      "timestamp": "2026-12-20T12:18:32+00:00",
+      "followers": 945,
+      "likes": 9709,
+      "following": 139,
       "videos": 34
     }
   ]
